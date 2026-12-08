@@ -24,6 +24,7 @@ Github: [https://github.com/torounit/inline-typography-controls](https://github.
 * **Font Family** — Apply an inline font family to the selected text, chosen from the font family presets defined in your theme's `theme.json`.
 * **Font Weight** — Apply an inline font weight to the selected text. Unlike Bold, it does not add a `<strong>` tag.
 * **Letter Spacing** — Apply an inline letter spacing to the selected text, using the same unit control as the block typography settings.
+* **Letter Case** — Apply an inline letter case (uppercase, lowercase or capitalize) to the selected text, using the same control as the block typography settings.
 * **Inline Block** — Wrap the selected text in an inline-block element (`display: inline-block`), which is useful for keeping a phrase from breaking across lines.
 * **Side comment** — Wrap the selected text in a `<small>` tag, useful for side comments and supplementary text such as captions or fine print.
 
@@ -43,6 +44,7 @@ The Letter Spacing toolbar button icon is the "format_letter_spacing" icon from 
 
 ### Unreleased
 
+* Add a Letter Case control, letting you apply an inline letter case.
 * Add a Font Weight control, letting you apply an inline font weight.
 * Add a Letter Spacing control, letting you apply an inline letter spacing.
 * Update dependencies.
