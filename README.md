@@ -3,8 +3,8 @@
 Contributors: Toro_Unit,hamworks  
 Donate link: https://www.paypal.me/torounit  
 Tags: Typography, Font Size, Font Family  
-Requires at least: 6.8  
-Tested up to: 7.1  
+Requires at least: 7.0  
+Tested up to: 7.2  
 Requires PHP: 8.2  
 Stable tag: 0.5.2  
 License: GPLv3 or later  
@@ -46,9 +46,9 @@ The Letter Spacing toolbar button icon is the "format_letter_spacing" icon from 
 * Add a Font Weight control, letting you apply an inline font weight.
 * Add a Letter Spacing control, letting you apply an inline letter spacing.
 * Update dependencies.
-* Requires WordPress 6.8 or later.
+* Requires WordPress 7.0 or later.
 * Requires PHP 8.2 or later.
-* Tested up to WordPress 7.1.
+* Tested up to WordPress 7.2.
 
 ### 0.5.1
 
