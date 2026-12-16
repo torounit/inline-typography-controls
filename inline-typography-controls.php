@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Inline Typography Controls
  * Description: Add inline typography controls to the editor.
- * Version: 0.5.2
+ * Version: 0.6.0
  * Requires at least: 7.0
  * Requires PHP: 8.2
  * Author: Toro_Unit
