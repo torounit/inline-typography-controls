@@ -20,20 +20,20 @@
 	},
 	"lint-staged": {
 		"*.{js,json,ts,tsx}": [
-			"npm run format"
+			"pnpm run format"
 		],
 		"*.{js,ts,tsx}": [
-			"npm run lint-js:fix"
+			"pnpm run lint-js:fix"
 		],
 		"*.{ts,tsx}": [
-			"bash -c 'npm run type-check'"
+			"bash -c 'pnpm run type-check'"
 		],
 		"{*.css,*.scss}": [
-			"npm run lint-css:fix"
+			"pnpm run lint-css:fix"
 		],
 		"*.php": [
 			"composer format",
-			"npm run lint-php"
+			"pnpm run lint-php"
 		]
 	},
 	"dependencies": {
@@ -46,10 +46,13 @@
 		"@wordpress/rich-text": "^8.0.0"
 	},
 	"devDependencies": {
+		"@types/react": "^18.3.31",
+		"@types/react-dom": "^18.3.7",
 		"@types/wordpress__block-editor": "^15.0.8",
 		"@wordpress/env": "^12.0.0",
 		"@wordpress/prettier-config": "^5.0.0",
 		"@wordpress/scripts": "^37.0.0",
+		"@wordpress/stylelint-config": "^27.0.0",
 		"husky": "^9.1.7",
 		"lint-staged": "^17.6.0",
 		"npm-run-all": "^4.1.5",
@@ -58,5 +61,6 @@
 	"peerDependencies": {
 		"react": "^18.0.0",
 		"react-dom": "^18.0.0"
-	}
+	},
+	"packageManager": "pnpm@12.29.0"
 }
