@@ -246,6 +246,9 @@ importers:
       prettier:
         specifier: npm:wp-prettier@^3.9.6
         version: wp-prettier@3.9.6
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
 packages:
 
