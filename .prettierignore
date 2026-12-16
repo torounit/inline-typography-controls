@@ -1,6 +1,6 @@
 .cache
 build
 vendor
-package-lock.json
+pnpm-lock.yaml
 .github/workflows/*
 theme.json
