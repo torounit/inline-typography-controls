@@ -6,7 +6,7 @@ Tags: Typography, Font Size, Font Family
 Requires at least: 7.0  
 Tested up to: 7.2  
 Requires PHP: 8.2  
-Stable tag: 0.5.2  
+Stable tag: 0.6.0  
 License: GPLv3 or later  
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -42,7 +42,7 @@ The Letter Spacing toolbar button icon is the "format_letter_spacing" icon from 
 
 ## Changelog
 
-### Unreleased
+### 0.6.0
 
 * Add a Letter Case control, letting you apply an inline letter case.
 * Add a Font Weight control, letting you apply an inline font weight.
